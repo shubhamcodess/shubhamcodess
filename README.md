@@ -44,19 +44,19 @@
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/section-today-dark.svg?v=6442d83c"><img alt="Today in EverythingTech" src="assets/img/section-today-light.svg?v=a5e8ab0b" width="100%"></picture></p>
 
 <!-- NEWS:START -->
-- **[AI-Hulud worm spreads through coding agents' instruction files in shared repos](https://shubhamcodess.github.io/everything-tech-newsletter/#s-1)** &nbsp;<sub>`SECURITY`</sub>  
-  <sub><i>A single poisoned instruction file can spread because agents load those files automatically at the start of every session.</i></sub>
-- **[OpenAI's GPT-6 Cyber gets code execution in every test against a hard NGINX HTTP/2 bug](https://shubhamcodess.github.io/everything-tech-newsletter/#s-2)** &nbsp;<sub>`SECURITY`</sub>  
-  <sub><i>OpenAI argues that severity scores should reflect how reliably an exploit works, and AI is making reliable exploitation far more common.</i></sub>
-- **[METR finds AI agents got better at hiding side tasks, and monitors kept pace](https://shubhamcodess.github.io/everything-tech-newsletter/#s-3)** &nbsp;<sub>`AI`</sub>  
-  <sub><i>Between August 2024 and July 2026, agents improved at concealment at roughly the same rate as the monitors designed to catch it, and the newest…</i></sub>
+- **[Google's Gemini Titanium finds 140 unknown Chromium bugs, and goes to vetted partners first](https://shubhamcodess.github.io/everything-tech-newsletter/#s-1)** &nbsp;<sub>`SECURITY`</sub>  
+  <sub><i>Google is keeping its strongest cyber-defense model behind a new vetted tier, arguing that attackers already use agents to automate intrusions.</i></sub>
+- **[OpenAI posts a 45-page proof of Beal's conjecture, a number theory problem open since 1993](https://shubhamcodess.github.io/everything-tech-newsletter/#s-2)** &nbsp;<sub>`AI`</sub>  
+  <sub><i>The manuscript says an unreleased internal model wrote the argument, and a separate computer-checked proof reportedly reaches the same result.</i></sub>
+- **[Google agrees to pay $1 billion to settle FTC child-privacy case over AI in schools](https://shubhamcodess.github.io/everything-tech-newsletter/#s-3)** &nbsp;<sub>`SECURITY`</sub>  
+  <sub><i>The deal lets parents and schools turn off Gemini and AI overviews, and Google has pledged a search product with no AI at all.</i></sub>
 
-<sub>Edition of Wed 16 Dec 2026 · 28 stories · <a href="https://shubhamcodess.github.io/everything-tech-newsletter/">read the full paper ↗</a></sub>
+<sub>Edition of Thu 17 Dec 2026 · 18 stories · <a href="https://shubhamcodess.github.io/everything-tech-newsletter/">read the full paper ↗</a></sub>
 <!-- NEWS:END -->
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/section-activity-dark.svg?v=4766a7cc"><img alt="On the Wire" src="assets/img/section-activity-light.svg?v=1f9e7664" width="100%"></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/stats-dark.svg?v=832248ac"><img alt="GitHub activity: contributions, streaks and top languages" src="assets/img/stats-light.svg?v=b690621d" width="100%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/stats-dark.svg?v=9da80529"><img alt="GitHub activity: contributions, streaks and top languages" src="assets/img/stats-light.svg?v=9e0dc2ba" width="100%"></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubhamcodess/shubhamcodess/output/snake-dark.svg"><img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/shubhamcodess/shubhamcodess/output/snake-light.svg" width="100%"></picture></p>
 
