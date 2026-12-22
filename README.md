@@ -44,19 +44,19 @@
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/section-today-dark.svg?v=6442d83c"><img alt="Today in EverythingTech" src="assets/img/section-today-light.svg?v=a5e8ab0b" width="100%"></picture></p>
 
 <!-- NEWS:START -->
-- **[OpenAI claims a proof of the Birch and Swinnerton-Dyer conjecture, but mathematicians have not verified it](https://shubhamcodess.github.io/everything-tech-newsletter/#s-1)** &nbsp;<sub>`AI`</sub>  
-  <sub><i>OpenAI says an unreleased model solved one of the seven Millennium Prize problems, and the claim has not been checked by anyone outside the company…</i></sub>
-- **[A Gemini feed leaked the titles of other users' chats through an unauthenticated update stream](https://shubhamcodess.github.io/everything-tech-newsletter/#s-2)** &nbsp;<sub>`SECURITY`</sub>  
-  <sub><i>The per-user notifications were marked as public, so a signed-out client could subscribe to them and receive other people's chat titles.</i></sub>
-- **[TypeScript 7.1 adds Content Mappers, a compiler-level plugin system for importing SQL, TOML and Vue files](https://shubhamcodess.github.io/everything-tech-newsletter/#s-4)** &nbsp;<sub>`LANGUAGES`</sub>  
-  <sub><i>Imports of non-TypeScript files receive full types at check time, with no generated declaration files on disk and no background watcher.</i></sub>
+- **[Anthropic launches Opus 5.6 and Sonnet 5.6, with safeguards that redirect biology, cyber and pretraining requests](https://shubhamcodess.github.io/everything-tech-newsletter/#s-1)** &nbsp;<sub>`AI`</sub>  
+  <sub><i>Both models keep their predecessors' prices, but the new safeguards will route some requests in biology, cybersecurity, cryptography and AI research…</i></sub>
+- **[Anthropic will block Claude from LLM pretraining research and has changed how it trains public models](https://shubhamcodess.github.io/everything-tech-newsletter/#s-2)** &nbsp;<sub>`AI`</sub>  
+  <sub><i>The company admits the restriction is unpopular and says its internal research models are not limited the same way.</i></sub>
+- **[OpenAI's GPT-6.2 Cyber finds and patches bugs in compiled software without source code](https://shubhamcodess.github.io/everything-tech-newsletter/#s-3)** &nbsp;<sub>`SECURITY`</sub>  
+  <sub><i>Access is limited to selected customers, including through Amazon Bedrock, while other Daybreak Red customers get looser refusal rules for defensive…</i></sub>
 
-<sub>Edition of Mon 21 Dec 2026 · 18 stories · <a href="https://shubhamcodess.github.io/everything-tech-newsletter/">read the full paper ↗</a></sub>
+<sub>Edition of Tue 22 Dec 2026 · 18 stories · <a href="https://shubhamcodess.github.io/everything-tech-newsletter/">read the full paper ↗</a></sub>
 <!-- NEWS:END -->
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/section-activity-dark.svg?v=4766a7cc"><img alt="On the Wire" src="assets/img/section-activity-light.svg?v=1f9e7664" width="100%"></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/stats-dark.svg?v=4cb11a8f"><img alt="GitHub activity: contributions, streaks and top languages" src="assets/img/stats-light.svg?v=70748c3d" width="100%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/stats-dark.svg?v=d07944b6"><img alt="GitHub activity: contributions, streaks and top languages" src="assets/img/stats-light.svg?v=3708e181" width="100%"></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubhamcodess/shubhamcodess/output/snake-dark.svg"><img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/shubhamcodess/shubhamcodess/output/snake-light.svg" width="100%"></picture></p>
 
