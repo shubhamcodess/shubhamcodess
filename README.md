@@ -44,19 +44,19 @@
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/section-today-dark.svg?v=6442d83c"><img alt="Today in EverythingTech" src="assets/img/section-today-light.svg?v=a5e8ab0b" width="100%"></picture></p>
 
 <!-- NEWS:START -->
-- **[Anthropic confirms some Claude Desktop users received a hidden device-check module](https://shubhamcodess.github.io/everything-tech-newsletter/#s-1)** &nbsp;<sub>`SECURITY`</sub>  
-  <sub><i>An engineer on Claude Code confirmed that the module, called Umber Finch, was shipped quietly to some users.</i></sub>
-- **[Ansible Galaxy goes offline after a zero-day breach, and collections pulled since December 7 need checking](https://shubhamcodess.github.io/everything-tech-newsletter/#s-2)** &nbsp;<sub>`SECURITY`</sub>  
-  <sub><i>The official registry for Ansible collections is down during an investigation, and anyone who downloaded from it since December 7 should verify what…</i></sub>
-- **[Trump will not sign the AI chip export bill, but it becomes law anyway](https://shubhamcodess.github.io/everything-tech-newsletter/#s-3)** &nbsp;<sub>`AI`</sub>  
-  <sub><i>The Export Controls Modernization Act of 2026 would ban sales of Nvidia's most advanced Blackwell chips to China and require chip location checks…</i></sub>
+- **[Google says an attacker copied code from two Gemini 4 models through a test environment](https://shubhamcodess.github.io/everything-tech-newsletter/#s-1)** &nbsp;<sub>`SECURITY`</sub>  
+  <sub><i>The company says customer data, training data and its unreleased models were not touched, but the intrusion ran through a vulnerability tied to an…</i></sub>
+- **[A 26-year-old glibc format-string bug gives local users a root shell on major Linux distributions](https://shubhamcodess.github.io/everything-tech-newsletter/#s-2)** &nbsp;<sub>`SECURITY`</sub>  
+  <sub><i>The researchers say the flaw works on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch, and that most systems are still exposed.</i></sub>
+- **[ConfusedTCP: a remotely reachable Linux kernel memory corruption flaw patched in v7.4](https://shubhamcodess.github.io/everything-tech-newsletter/#s-3)** &nbsp;<sub>`SECURITY`</sub>  
+  <sub><i>Servers that run both IPv4 and IPv6 are exposed, and the stable 6.12, 6.6 and 6.1 branches had no patch as of December 29.</i></sub>
 
-<sub>Edition of Tue 29 Dec 2026 · 11 stories · <a href="https://shubhamcodess.github.io/everything-tech-newsletter/">read the full paper ↗</a></sub>
+<sub>Edition of Wed 30 Dec 2026 · 17 stories · <a href="https://shubhamcodess.github.io/everything-tech-newsletter/">read the full paper ↗</a></sub>
 <!-- NEWS:END -->
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/section-activity-dark.svg?v=4766a7cc"><img alt="On the Wire" src="assets/img/section-activity-light.svg?v=1f9e7664" width="100%"></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/stats-dark.svg?v=c772d7b0"><img alt="GitHub activity: contributions, streaks and top languages" src="assets/img/stats-light.svg?v=bc387917" width="100%"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/img/stats-dark.svg?v=aa3205f3"><img alt="GitHub activity: contributions, streaks and top languages" src="assets/img/stats-light.svg?v=312c928c" width="100%"></picture></p>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shubhamcodess/shubhamcodess/output/snake-dark.svg"><img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/shubhamcodess/shubhamcodess/output/snake-light.svg" width="100%"></picture></p>
 
